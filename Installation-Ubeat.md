@@ -2,6 +2,17 @@
 
 ## Installer les dépendances
 
+### Télécharger le code source
+Créer un dossier sur votre machine pour conserver le code (Ex: `C:\Users\wfortin\GLO3102\UBeat`)
+Ouvrir un terminal et se déplacer dans ce dossier:
+```
+cd C:\Users\wfortin\Downloads
+```
+Cloner le répertoire UBeat
+```
+git clone https://github.com/wfortin/UBeat.git
+```
+
 ### Installer MongoDB
 Suivre le guide d'installation officiel pour votre poste de travail :
 * [Windows](http://docs.mongodb.org/manual/tutorial/install-mongodb-on-windows/)
