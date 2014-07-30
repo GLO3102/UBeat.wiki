@@ -2,6 +2,12 @@
 
 ## Installer les dépendances
 
+### Installer Git
+Suivre le guide d'installation de Git pour votre poste de travail :
+* [Windows](http://www.git-scm.com/book/en/Getting-Started-Installing-Git#Installing-on-Windows)
+* [Mac](http://www.git-scm.com/book/en/Getting-Started-Installing-Git#Installing-on-Mac)
+* [Linux](http://www.git-scm.com/book/en/Getting-Started-Installing-Git#Installing-on-Linux)
+
 ### Télécharger le code source
 Créer un dossier sur votre machine pour conserver le code (Ex: `C:\Users\wfortin\GLO3102\UBeat`)
 Ouvrir un terminal et se déplacer dans ce dossier:
