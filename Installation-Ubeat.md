@@ -1,5 +1,7 @@
 # Installer UBeat localement
 
+## Installer les dépendances
+
 ### Installer MongoDB
 Suivre le guide d'installation officiel pour votre poste de travail :
 * [Windows](http://docs.mongodb.org/manual/tutorial/install-mongodb-on-windows/)
@@ -28,8 +30,16 @@ npm -v
 ```
 Devrais afficher v1.3.x, si vous avez un message d'erreur npm ne s'est pas installé correctement.
 
+### Installer les librairies Node
+Lancer la commande:
+```
+npm install
+```
+
+## Lancer l'application
+
 ### Lancer la base de donnée mongo:
-Avec votre terminal (cmd) exécuter la commande suivante:
+Exécuter la commande suivante:
 
 * Windows:
 ```
@@ -42,4 +52,10 @@ mongod
 Ubuntu:
 ```
 sudo service mongod start
+```
+
+### Compiler et lancer UBeat
+Exécuter la commande suivante:
+```
+gulp
 ```
