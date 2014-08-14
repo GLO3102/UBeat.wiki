@@ -12,7 +12,7 @@ Suivre le guide d'installation de Git pour votre poste de travail :
 Créer un dossier sur votre machine pour conserver le code (Ex: `C:\Users\wfortin\GLO3102\UBeat`)
 Ouvrir un terminal et se déplacer dans ce dossier:
 ```
-cd C:\Users\wfortin\Downloads
+cd C:\Users\wfortin\GLO3102\UBeat
 ```
 Cloner le répertoire UBeat
 ```
