@@ -52,7 +52,10 @@ Lancer la commande:
 ```
 npm install
 ```
-
+Ensuite installer globalement `gulp`, notre outil de compilation:
+```
+npm install -g gulp
+```
 ## Lancer l'application
 
 ### Lancer la base de donnée mongo:
