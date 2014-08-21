@@ -1,33 +1,33 @@
-### Se connecter/déconnecter
+##### Se connecter/déconnecter
 POST /login
 GET /logout
 
-### Enregistrer un nouvel utilisateur
+##### Enregistrer un nouvel utilisateur
 GET /signup'
 POST /signup'
 
-### Token info
+##### Token info
 GET /tokenInfo
 
-### Recherche
+##### Recherche
 GET /search
 GET /search/album
 GET /search/artist
 GET /search/track
 
-### Utilisateurs
+##### Utilisateurs
 GET /users
 GET /users/:id
 GET /search/users
 
-### Album
+##### Album
 GET /album/:id
 GET /album/:id/tracks
 
-### Artiste
+##### Artiste
 GET /artist/:id
 
-### Listes de lectures
+##### Listes de lectures
 GET /playlists
 POST /playlists
 POST /playlists/:id/tracks
