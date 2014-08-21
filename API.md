@@ -20,19 +20,16 @@
 - [<code>GET</code> /search/users'](https://github.com/wfortin/UBeat/wiki/)
 
 ##### Album
-- [<code>GET</code> /album/:id'](https://github.com/wfortin/UBeat/wiki/)
-- [<code>GET</code> /album/:id/tracks'](https://github.com/wfortin/UBeat/wiki/)
+- [<code>GET</code> /albums/:id'](https://github.com/wfortin/UBeat/wiki/)
+- [<code>GET</code> /albums/:id/tracks'](https://github.com/wfortin/UBeat/wiki/)
 
 ##### Artiste
-- [<code>GET</code> /artist/:id'](https://github.com/wfortin/UBeat/wiki/)
+- [<code>GET</code> /artists/:id'](https://github.com/wfortin/UBeat/wiki/)
 
 ##### Listes de lectures
-GET /playlists
-POST /playlists
-POST /playlists/:id/tracks
-DELETE  /playlists/:playlistId/tracks/:trackId
-GET /playlists/:id
-PUT   /playlists/:id
-- [<code>GET</code> /artist/:id'](https://github.com/wfortin/UBeat/wiki/)
-- [<code>GET</code> /artist/:id'](https://github.com/wfortin/UBeat/wiki/)
-- [<code>GET</code> /artist/:id'](https://github.com/wfortin/UBeat/wiki/)
+- [<code>GET</code> /playlists'](https://github.com/wfortin/UBeat/wiki/)
+- [<code>GET</code> /playlists/:id'](https://github.com/wfortin/UBeat/wiki/)
+- [<code>POST</code> /playlists'](https://github.com/wfortin/UBeat/wiki/)
+- [<code>PUT</code> /playlists/:id'](https://github.com/wfortin/UBeat/wiki/)
+- [<code>POST</code> /playlists/:id/tracks'](https://github.com/wfortin/UBeat/wiki/)
+- [<code>DELETE</code> /playlists/:playlistId/tracks/:trackId'](https://github.com/wfortin/UBeat/wiki/)
