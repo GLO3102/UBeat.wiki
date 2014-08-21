@@ -1,7 +1,7 @@
 ##### Se connecter/déconnecter
 POST /login
 GET /logout
-
+- **[<code>GET</code> /login](https://github.com/wfortin/UBeat/wiki/)**
 ##### Enregistrer un nouvel utilisateur
 GET /signup'
 POST /signup'
