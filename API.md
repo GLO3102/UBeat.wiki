@@ -1,31 +1,30 @@
 ##### Se connecter/déconnecter
-POST /login
-GET /logout
-- **[<code>GET</code> /login](https://github.com/wfortin/UBeat/wiki/)**
+- [<code>POST</code> /login](https://github.com/wfortin/UBeat/wiki/)
+- [<code>GET</code> /logout](https://github.com/wfortin/UBeat/wiki/)
+
 ##### Enregistrer un nouvel utilisateur
-GET /signup'
-POST /signup'
+- [<code>POST</code> /signup'](https://github.com/wfortin/UBeat/wiki/)
 
 ##### Token info
-GET /tokenInfo
+- [<code>GET</code> /tokenInfo'](https://github.com/wfortin/UBeat/wiki/)
 
 ##### Recherche
-GET /search
-GET /search/album
-GET /search/artist
-GET /search/track
+- [<code>POST</code> /search'](https://github.com/wfortin/UBeat/wiki/)
+- [<code>POST</code> /search/album'](https://github.com/wfortin/UBeat/wiki/)
+- [<code>POST</code> /search/artist'](https://github.com/wfortin/UBeat/wiki/)
+- [<code>POST</code> /search/track'](https://github.com/wfortin/UBeat/wiki/)
 
 ##### Utilisateurs
-GET /users
-GET /users/:id
-GET /search/users
+- [<code>GET</code> /users'](https://github.com/wfortin/UBeat/wiki/)
+- [<code>GET</code> /users/:id'](https://github.com/wfortin/UBeat/wiki/)
+- [<code>GET</code> /search/users'](https://github.com/wfortin/UBeat/wiki/)
 
 ##### Album
-GET /album/:id
-GET /album/:id/tracks
+- [<code>GET</code> /album/:id'](https://github.com/wfortin/UBeat/wiki/)
+- [<code>GET</code> /album/:id/tracks'](https://github.com/wfortin/UBeat/wiki/)
 
 ##### Artiste
-GET /artist/:id
+- [<code>GET</code> /artist/:id'](https://github.com/wfortin/UBeat/wiki/)
 
 ##### Listes de lectures
 GET /playlists
@@ -34,3 +33,6 @@ POST /playlists/:id/tracks
 DELETE  /playlists/:playlistId/tracks/:trackId
 GET /playlists/:id
 PUT   /playlists/:id
+- [<code>GET</code> /artist/:id'](https://github.com/wfortin/UBeat/wiki/)
+- [<code>GET</code> /artist/:id'](https://github.com/wfortin/UBeat/wiki/)
+- [<code>GET</code> /artist/:id'](https://github.com/wfortin/UBeat/wiki/)
