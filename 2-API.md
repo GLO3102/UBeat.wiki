@@ -9,10 +9,10 @@
 - [<code>GET</code> /tokenInfo]()
 
 ##### Recherche
-- [<code>POST</code> /search]()
-- [<code>POST</code> /search/album]()
-- [<code>POST</code> /search/artist]()
-- [<code>POST</code> /search/track]()
+- [<code>GET</code> /search]()
+- [<code>GET</code> /search/album]()
+- [<code>GET</code> /search/artist]()
+- [<code>GET</code> /search/track]()
 
 ##### Utilisateurs
 - [<code>GET</code> /users]()
