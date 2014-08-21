@@ -3,21 +3,21 @@
 - [<code>GET</code> /logout](https://github.com/wfortin/UBeat/wiki/2.1-Se-connecter-d%C3%A9connecter#get-logout)
 
 ##### Enregistrer un nouvel utilisateur
-- [<code>POST</code> /signup]()
+- [<code>POST</code> /signup](https://github.com/wfortin/UBeat/wiki/2.2-Enregistrer-un-nouvel-utilisateur#post-signup)
 
 ##### Token info
-- [<code>GET</code> /tokenInfo]()
+- [<code>GET</code> /tokenInfo](https://github.com/wfortin/UBeat/wiki/2.3-Token-info#get-tokeninfo)
 
 ##### Recherche
-- [<code>GET</code> /search]()
-- [<code>GET</code> /search/album]()
-- [<code>GET</code> /search/artist]()
-- [<code>GET</code> /search/track]()
+- [<code>GET</code> /search](https://github.com/wfortin/UBeat/wiki/2.4.1-Recherche-globale)
+- [<code>GET</code> /search/album](https://github.com/wfortin/UBeat/wiki/2.4.2-Recherche-par-album)
+- [<code>GET</code> /search/artist](https://github.com/wfortin/UBeat/wiki/2.4.3-Recherche-par-artiste)
+- [<code>GET</code> /search/track](https://github.com/wfortin/UBeat/wiki/2.4.3-Recherche-par-chanson)
 
 ##### Utilisateurs
-- [<code>GET</code> /users]()
-- [<code>GET</code> /users/:id]()
-- [<code>GET</code> /search/users]()
+- [<code>GET</code> /users](https://github.com/wfortin/UBeat/wiki/2.5-Utilisateurs#get-users)
+- [<code>GET</code> /users/:id](https://github.com/wfortin/UBeat/wiki/2.5-Utilisateurs#get-usersid)
+- [<code>GET</code> /search/users](https://github.com/wfortin/UBeat/wiki/2.5-Utilisateurs#get-searchuser)
 
 ##### Album
 - [<code>GET</code> /albums/:id]()
