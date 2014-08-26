@@ -18,6 +18,8 @@
 - [<code>GET</code> /users](https://github.com/wfortin/UBeat/wiki/2.5-Utilisateurs#get-users)
 - [<code>GET</code> /users/:id](https://github.com/wfortin/UBeat/wiki/2.5-Utilisateurs#get-usersid)
 - [<code>GET</code> /search/users](https://github.com/wfortin/UBeat/wiki/2.5-Utilisateurs#get-searchuser)
+- [<code>POST</code> /follow](https://github.com/GLO3102/UBeat/wiki/2.5-Utilisateurs#post-follow)
+- [<code>DELETE</code> /follow/:id](https://github.com/GLO3102/UBeat/wiki/2.5-Utilisateurs#delete-followid)
 
 ##### Album
 - [<code>GET</code> /albums/:id]()
