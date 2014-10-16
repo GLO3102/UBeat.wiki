@@ -27,6 +27,7 @@
 
 ##### Artiste
 - [<code>GET</code> /artists/:id]()
+- [<code>GET</code> /artists/:id/albums]()
 
 ##### Listes de lectures
 - [<code>GET</code> /playlists]()
