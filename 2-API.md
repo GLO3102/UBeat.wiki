@@ -22,8 +22,8 @@
 - [<code>DELETE</code> /follow/:id](https://github.com/GLO3102/UBeat/wiki/2.5-Utilisateurs#delete-followid)
 
 ##### Album
-- [<code>GET</code> /albums/:id]()
-- [<code>GET</code> /albums/:id/tracks]()
+- [<code>GET</code> /albums/:id](https://github.com/GLO3102/UBeat/wiki/2.6-Albums#get-albumsid)
+- [<code>GET</code> /albums/:id/tracks](https://github.com/GLO3102/UBeat/wiki/2.6-Albums#get-albumidtracks)
 
 ##### Artiste
 - [<code>GET</code> /artists/:id]()
