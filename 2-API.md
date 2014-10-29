@@ -30,9 +30,9 @@
 - [<code>GET</code> /artists/:id/albums]()
 
 ##### Listes de lectures
-- [<code>GET</code> /playlists]()
-- [<code>GET</code> /playlists/:id]()
-- [<code>POST</code> /playlists]()
-- [<code>PUT</code> /playlists/:id]()
-- [<code>POST</code> /playlists/:id/tracks]()
-- [<code>DELETE</code> /playlists/:playlistId/tracks/:trackId]()
+- [<code>GET</code> /playlists](https://github.com/GLO3102/UBeat/wiki/2.8-Playlists#get-playlists)
+- [<code>GET</code> /playlists/:id](https://github.com/GLO3102/UBeat/wiki/2.8-Playlists#get-playlistsid)
+- [<code>POST</code> /playlists](https://github.com/GLO3102/UBeat/wiki/2.8-Playlists#post-playlists)
+- [<code>PUT</code> /playlists/:id](https://github.com/GLO3102/UBeat/wiki/2.8-Playlists#put-playlistsid)
+- [<code>POST</code> /playlists/:id/tracks](https://github.com/GLO3102/UBeat/wiki/2.8-Playlists#post-playlistsidtracks)
+- [<code>DELETE</code> /playlists/:playlistId/tracks/:trackId](https://github.com/GLO3102/UBeat/wiki/2.8-Playlists#delete-playlistsplaylistidtrackstrackid)
