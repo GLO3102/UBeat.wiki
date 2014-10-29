@@ -26,8 +26,8 @@
 - [<code>GET</code> /albums/:id/tracks](https://github.com/GLO3102/UBeat/wiki/2.6-Albums#get-albumidtracks)
 
 ##### Artiste
-- [<code>GET</code> /artists/:id]()
-- [<code>GET</code> /artists/:id/albums]()
+- [<code>GET</code> /artists/:id](https://github.com/GLO3102/UBeat/wiki/2.7-Artiste#get-artistsid)
+- [<code>GET</code> /artists/:id/albums](https://github.com/GLO3102/UBeat/wiki/2.7-Artiste#get-artistsidalbums)
 
 ##### Listes de lectures
 - [<code>GET</code> /playlists](https://github.com/GLO3102/UBeat/wiki/2.8-Playlists#get-playlists)
