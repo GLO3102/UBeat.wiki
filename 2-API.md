@@ -12,7 +12,7 @@
 - [<code>GET</code> /search](https://github.com/wfortin/UBeat/wiki/2.4.1-Recherche-globale)
 - [<code>GET</code> /search/albums](https://github.com/wfortin/UBeat/wiki/2.4.2-Recherche-par-album)
 - [<code>GET</code> /search/artists](https://github.com/wfortin/UBeat/wiki/2.4.3-Recherche-par-artiste)
-- [<code>GET</code> /search/track](https://github.com/wfortin/UBeat/wiki/2.4.3-Recherche-par-chanson)
+- [<code>GET</code> /search/tracks](https://github.com/wfortin/UBeat/wiki/2.4.3-Recherche-par-chanson)
 
 ##### Utilisateurs
 - [<code>GET</code> /users](https://github.com/wfortin/UBeat/wiki/2.5-Utilisateurs#get-users)
