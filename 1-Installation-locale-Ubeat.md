@@ -16,7 +16,7 @@ cd C:\Users\wfortin\GLO3102\UBeat
 ```
 Cloner le répertoire UBeat
 ```
-git clone https://github.com/wfortin/UBeat.git
+git clone https://github.com/GLO3102/UBeat.git
 ```
 
 ### Installer MongoDB
