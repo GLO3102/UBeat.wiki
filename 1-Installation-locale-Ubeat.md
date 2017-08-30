@@ -40,12 +40,10 @@ Vérifier que Node est installé avec la commande:
 ```
 node -v
 ```
-Devrais afficher v0.10.x, si vous avez un message d'erreur Node ne s'est pas installé correctement.
 Vérifier que Node est installé avec la commande:
 ```
 npm -v
 ```
-Devrais afficher v1.3.x, si vous avez un message d'erreur npm ne s'est pas installé correctement.
 
 ### Installer les librairies Node
 Lancer la commande:
@@ -63,7 +61,7 @@ Exécuter la commande suivante:
 
 * Windows:
 ```
-C:\Program Files\MongoDB\bin\mongod.exe
+C:\Program Files\MongoDB\Server\XX\bin\mongod.exe (assurez-vous d'avoir créé un dossier C:\data\db avant)
 ```
 Mac:
 ```
