@@ -50,10 +50,6 @@ Lancer la commande:
 ```
 npm install
 ```
-Ensuite installer globalement `gulp`, notre outil de compilation:
-```
-npm install -g gulp
-```
 ## Lancer l'application
 
 ### Lancer la base de donnée mongo:
@@ -72,10 +68,10 @@ Ubuntu:
 sudo service mongod start
 ```
 
-### Compiler et lancer UBeat
+### Lancer UBeat
 Exécuter la commande suivante:
 ```
-gulp
+npm start
 ```
 
 ### Vérifier que UBeat marche
