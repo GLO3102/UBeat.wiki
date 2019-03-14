@@ -1,5 +1,5 @@
 ##### Envoyer des appels non-sécurisés
--[/unsecure/](https://github.com/GLO3102/UBeat/wiki/Utilisation-sans-s%C3%A9curit%C3%A9-pour-le-livrable-2)
+- [/unsecure/](https://github.com/GLO3102/UBeat/wiki/Utilisation-sans-s%C3%A9curit%C3%A9-pour-le-livrable-2)
 
 ##### Se connecter/déconnecter
 - [<code>POST</code> /login](https://github.com/wfortin/UBeat/wiki/2.1-Se-connecter-d%C3%A9connecter#post-login)
